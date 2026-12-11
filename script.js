@@ -66,7 +66,7 @@ guessForm.addEventListener("submit", function (event) {
     messageEl.textContent = "Є така літера!";
   } else {
     wrongLetters.push(letter);
-    gallowsImg.src = "images/Hangman-" + wrongLetters.length + ".png";
+    gallowsImg.src = "images/hangman-" + wrongLetters.length + ".png";
     messageEl.textContent = "Такої літери немає.";
   }
 
