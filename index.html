@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hangman</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1>Гра «Hangman»</h1>
+
+    <img id="gallowsImg" class="gallows-img" src="images/hangman-0.png" alt="Стан шибениці">
+
+    <p>Підказка: <span id="hint"></span></p>
+    <p id="word" class="word"></p>
+    <p>Залишилось спроб: <strong id="attempts">6</strong></p>
+    <p>Помилкові літери: <span id="wrong">—</span></p>
+    <p id="message" class="message"></p>
+
+    <form id="guessForm" autocomplete="off">
+      <input type="text" id="letterInput" maxlength="1" placeholder="А">
+      <button type="submit" id="guessBtn">Перевірити</button>
+      <button type="button" id="restartBtn">Нова гра</button>
+    </form>
+  </main>
+</body>
+</html>
